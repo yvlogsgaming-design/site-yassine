@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quizz - Yassine Ghorbel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Yassine Ghorbel</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="stages.html">Stages</a></li>
+        <li><a href="evenements.html">Événements</a></li>
+        <li><a href="matieres.html">Matières</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a class="actif" href="quizz.html">Quizz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="temoignage.html">Témoignage IIT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Quizz : HTML, CSS et JavaScript</h2>
+      <p>Répondez aux 12 questions puis cliquez sur le bouton pour voir votre note.</p>
+      <form id="formQuizz">
+        <fieldset>
+          <legend>1. Quelle balise HTML5 sert à regrouper le menu de navigation ?</legend>
+          <label><input type="radio" name="q1" value="a"> &lt;menu&gt;</label><br>
+          <label><input type="radio" name="q1" value="b"> &lt;nav&gt;</label><br>
+          <label><input type="radio" name="q1" value="c"> &lt;header&gt;</label><br>
+        </fieldset>
+        <fieldset>
+          <legend>2. Quel langage permet de rendre une page web interactive ?</legend>
+          <label><input type="radio" name="q2" value="a"> CSS</label><br>
+          <label><input type="radio" name="q2" value="b"> HTML</label><br>
+          <label><input type="radio" name="q2" value="c"> JavaScript</label><br>
+        </fieldset>
+        <fieldset>
+          <legend>3. Quelle propriété CSS change la couleur de fond ?</legend>
+          <label><input type="radio" name="q3" value="a"> background-color</label><br>
+          <label><input type="radio" name="q3" value="b"> color</label><br>
+          <label><input type="radio" name="q3" value="c"> border</label><br>
+        </fieldset>
+        <fieldset>
+          <legend>4. Quelle balise relie un fichier CSS externe à une page ?</legend>
+          <label><input type="radio" name="q4" value="a"> &lt;style&gt;</label><br>
+          <label><input type="radio" name="q4" value="b"> &lt;link&gt;</label><br>
+          <label><input type="radio" name="q4" value="c"> &lt;script&gt;</label><br>
+        </fieldset>
+        <fieldset>
+          <legend>5. Quelle méthode retourne un élément à partir de son id ?</legend>
+          <label><input type="radio" name="q5" value="a"> document.getElementById()</label><br>
+          <label><input type="radio" name="q5" value="b"> document.write()</label><br>
+          <label><input type="radio" name="q5" value="c"> window.open()</label><br>
+        </fieldset>
+        <fieldset>
+          <legend>6. Quel attribut permet d'appeler un fichier JavaScript externe ?</legend>
+          <label><input type="radio" name="q6" value="a"> href</label><br>
+          <label><input type="radio" name="q6" value="b"> src</label><br>
+          <label><input type="radio" name="q6" value="c"> name</label><br>
+        </fieldset>
+        <fieldset>
+          <legend>7. Quelle balise sémantique contient un contenu indépendant ?</legend>
+          <label><input type="radio" name="q7" value="a"> &lt;article&gt;</label><br>
+          <label><input type="radio" name="q7" value="b"> &lt;div&gt;</label><br>
+          <label><input type="radio" name="q7" value="c"> &lt;span&gt;</label><br>
+        </fieldset>
+        <fieldset>
+          <legend>8. Quelle méthode affiche une boîte de message ?</legend>
+          <label><input type="radio" name="q8" value="a"> prompt()</label><br>
+          <label><input type="radio" name="q8" value="b"> alert()</label><br>
+          <label><input type="radio" name="q8" value="c"> innerHTML()</label><br>
+        </fieldset>
+        <fieldset>
+          <legend>9. Quel opérateur compare le contenu et le type ?</legend>
+          <label><input type="radio" name="q9" value="a"> ==</label><br>
+          <label><input type="radio" name="q9" value="b"> =</label><br>
+          <label><input type="radio" name="q9" value="c"> ===</label><br>
+        </fieldset>
+        <fieldset>
+          <legend>10. Quel mot-clé sert à déclarer une fonction ?</legend>
+          <label><input type="radio" name="q10" value="a"> function</label><br>
+          <label><input type="radio" name="q10" value="b"> var</label><br>
+          <label><input type="radio" name="q10" value="c"> return</label><br>
+        </fieldset>
+        <fieldset>
+          <legend>11. Quelle balise sert à insérer une image ?</legend>
+          <label><input type="radio" name="q11" value="a"> &lt;image&gt;</label><br>
+          <label><input type="radio" name="q11" value="b"> &lt;img&gt;</label><br>
+          <label><input type="radio" name="q11" value="c"> &lt;figure&gt;</label><br>
+        </fieldset>
+        <fieldset>
+          <legend>12. Qu'affiche document.write("123" + "456") ?</legend>
+          <label><input type="radio" name="q12" value="a"> 579</label><br>
+          <label><input type="radio" name="q12" value="b"> 123456</label><br>
+          <label><input type="radio" name="q12" value="c"> Erreur</label><br>
+        </fieldset>
+        <input type="button" value="Valider" id="btnValider">
+        <input type="reset" value="Recommencer">
+      </form>
+      <div id="resultat"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Site personnel - Programmation web I - IIT</p>
+  </footer>
+  <script src="js/quizz.js"></script>
+</body>
+</html>
